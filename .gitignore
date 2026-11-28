@@ -1,0 +1,15 @@
+# Git'in takip ETMEYECEĞİ dosyalar
+
+# Veri: çok büyük (3.7 GB) ve Kaggle verisi yeniden paylaşılamaz.
+# Arkadaşlar veriyi kendileri indirir: python -m src.kaggle_data ...
+data/
+
+# Python'un otomatik ürettiği önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Kişisel deneme dosyaları
+deneme.py
+
+# Not: models/ klasörü (2.4 MB) YÜKLENİYOR, böylece arkadaşların
+# veriyi indirmeden demoyu hemen çalıştırabilir.
