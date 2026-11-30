@@ -48,6 +48,8 @@ def _intents():
     add("A", [["HEAD", "HURT"]], "başım ağrıyor.")
 
     # Sosyal ifadeler (C)
+    add("C", [["HELLO"]], "merhaba.")
+    add("C", [["GOODBYE"]], "güle güle.")
     add("C", [["YES"]], "evet.")
     add("C", [["NO"]], "hayır.")
     add("C", [["YES", "PLEASE"]], "evet, lütfen.")
@@ -106,7 +108,7 @@ WORD_TR = {
     "WHERE": "nerede", "WAIT": "bekleyin", "SICK": "hasta", "HURT": "ağrı",
     "HEAD": "baş", "BATHROOM": "tuvalet", "WATER": "su", "DRINK": "içecek",
     "MILK": "süt", "FOOD": "yemek", "HUNGRY": "aç", "THIRSTY": "susamış",
-    "HOT": "sıcak",
+    "HOT": "sıcak","HELLO": "merhaba", "GOODBYE": "güle güle",
 }
 
 

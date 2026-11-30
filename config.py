@@ -18,7 +18,7 @@ MODEL_DIR = ROOT / "models"
 KAGGLE_NAMES = {
     "NONE": None,            # "işaret yok" sınıfı: kendimiz kaydediyoruz
     # ortak
-    "YES": "yes", "NO": "no", "PLEASE": "please", "THANK_YOU": "thankyou",
+    "YES": "yes", "NO": "no", "PLEASE": "please", "THANK_YOU": "thankyou","HELLO": "hello", "GOODBYE": "bye", 
     "WHERE": "where", "WAIT": "wait",
     # hastane
     "SICK": "sick", "HURT": "owie", "HEAD": "head", "BATHROOM": "potty",
