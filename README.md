@@ -9,8 +9,8 @@ Kamerada yapılan işaret dili (ASL) hareketlerini tanır, Türkçe cümleye çe
 1. **Python 3.11** kur. (MediaPipe, Python 3.13'ü desteklemiyor.)
 2. Projeyi indir:
    ```
-   git clone <repo-adresi>
-   cd isaret-dili
+   git clone https://github.com/emirhanlyc/dogal_dil_isleme.git
+   cd dogal_dil_isleme
    ```
 3. Kütüphaneleri kur:
    ```
